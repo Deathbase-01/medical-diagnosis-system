@@ -3,7 +3,7 @@
 
 ## Requirements
 
-Python 3.5 or newer.
+Python 3.10 or newer.
 
 Dependencies:
 
